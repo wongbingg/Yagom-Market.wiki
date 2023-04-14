@@ -1,1 +1,3 @@
-Welcome to the Yagom-Market wiki!
+### 적용한 기술
+
+HomeTap에서 사용한 기술들에 대해 자세히 설명합니다. 
